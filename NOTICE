@@ -1,0 +1,17 @@
+NOTICE
+
+This project is based on / modified from the upstream project:
+
+  Upstream repository: sindresorhus/yocto-queue
+  Upstream URL:        https://github.com/sindresorhus/yocto-queue
+  Upstream version:    1.2.2
+  Upstream commit:     72a8fa96a9d389765cdf2bb9c6daba8302fc375d
+  Upstream license:    MIT
+
+Upstream copyright notice (retained from the upstream `license` file):
+
+  Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
+
+The upstream MIT license text is reproduced verbatim in the `license` file in this
+repository. All changes relative to the upstream are documented in `readme.md`
+under the "ONGIKAN variant" section.

@@ -63,6 +63,40 @@ export default class Queue {
 		// return this.#head?.value;
 	}
 
+	last() {
+		if (!this.#tail) {
+			return;
+		}
+
+		return this.#tail.value;
+	}
+
+	contains(value) {
+		let current = this.#head;
+
+		while (current) {
+			if (Object.is(current.value, value)) {
+				return true;
+			}
+
+			current = current.next;
+		}
+
+		return false;
+	}
+
+	toArray() {
+		const result = [];
+		let current = this.#head;
+
+		while (current) {
+			result.push(current.value);
+			current = current.next;
+		}
+
+		return result;
+	}
+
 	clear() {
 		this.#head = undefined;
 		this.#tail = undefined;

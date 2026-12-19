@@ -69,6 +69,27 @@ export default class Queue<ValueType> implements Iterable<ValueType> {
 	peek(): ValueType | undefined;
 
 	/**
+	Get the last value in the queue without removing it.
+
+	@returns The value or `undefined` if the queue is empty.
+	*/
+	last(): ValueType | undefined;
+
+	/**
+	Check whether the queue contains the given value. Comparison uses SameValueZero (`Object.is`).
+
+	@returns `true` if the value is in the queue, `false` otherwise.
+	*/
+	contains(value: ValueType): boolean;
+
+	/**
+	Return a shallow-copy snapshot of the queue values, from front to back.
+
+	@returns An array of the current queue values.
+	*/
+	toArray(): ValueType[];
+
+	/**
 	Clear the queue.
 	*/
 	clear(): void;
